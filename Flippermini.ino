@@ -154,7 +154,7 @@ void setup() {
   pinMode(KEY_OK, INPUT_PULLUP);
   pinMode(KEY_BACK, INPUT_PULLUP);
 
-  SPI.begin(TFT_SCK, -1, TFT_MOSI, TFT_CS);
+  SPI.begin(TFT_SCK, -1, TFT_MOSI, -1);
 
   // Nếu màu bị sai (xanh thành đỏ), đổi INITR_BLACKTAB thành INITR_GREENTAB hoặc INITR_REDTAB
   tft.initR(INITR_BLACKTAB);
